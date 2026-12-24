@@ -1,0 +1,9 @@
+{
+    "train_samples": 1556,
+    "test_samples": 390,
+    "num_features": 63,
+    "num_classes": 10,
+    "scaler": "StandardScaler",
+    "split_ratio": "80:20",
+    "random_state": 42
+}

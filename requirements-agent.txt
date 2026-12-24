@@ -1,0 +1,5 @@
+pyautogui
+pygetwindow
+pywin32
+paho-mqtt>=2.1
+pillow

@@ -1,0 +1,12 @@
+{
+    "total_images": 2000,
+    "successful_images": 1946,
+    "failed_images": 54,
+    "success_rate": 97.3,
+    "num_classes": 10,
+    "num_features": 63,
+    "dataset_shape": [
+        1946,
+        64
+    ]
+}
