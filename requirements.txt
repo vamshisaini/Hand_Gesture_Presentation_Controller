@@ -7,3 +7,4 @@ streamlit
 streamlit-webrtc>=0.79
 av
 paho-mqtt>=2.1
+opencv-contrib-python
