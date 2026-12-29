@@ -27,7 +27,6 @@ Control a PowerPoint presentation using hand gestures through a browser-based ca
 1. Push the contents of this project folder to a GitHub repository.
 2. In Streamlit Community Cloud, create an app using that repository, branch `main`, and entrypoint `app.py`.
 3. Use Python 3.11
-4. Add the Cloudflare TURN credentials described in `DEPLOY.md` under the app's Streamlit Secrets.
 5. Deploy and check the app logs if the build fails.
 
 ## Run the PowerPoint agent on Windows
